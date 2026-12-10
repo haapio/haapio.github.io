@@ -1,172 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-        <title>Rome</title>
-        <link rel="icon" href="./assets/icons/golf.png" />
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-		    <link rel="stylesheet" href="./css/styles.css">
-        <script defer src="./js/script.js"></script>
-	</head>
-	<body>
-    <div id="main-content">
-      <div id="project-header">
-       <a class="button" href="./">
-              <span class="button-text">Back</span>
-            </a>
-        <div class="main-title">Rome</div>
-        <div class="body-text">In October 2027:
-          <ul>
-            <li>Fioranello</li>
-            <li>Parco Di Roma</li>
-            <li>Acquasanta</li>
-            <li>Parco de' Medici</li>
-            <li>Castelgandolfo</li>
-          </ul>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rome</title>
+<meta name="description" content="">
+<link rel="icon" href="./assets/icons/golf.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles2.css">
+<!--
+<style>
+:root{
+  --pine:#0f2e24; --pine-2:#17423a; --fog:#eef2ee; --ink:#13201b; --mute:#5b6b63;
+  --line:#d5ddd6; --ball:#e9e36a;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--body);background:var(--fog);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 
-        </div>
-        <image class="project-header-image" src="./assets/images/roma-large.jpeg"></image>
+.hero{background:var(--pine);color:var(--fog);padding:28px 0 clamp(40px,7vw,72px)}
+.back{display:inline-block;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 16px;border:1px solid #3b5f52;border-radius:999px;margin-bottom:clamp(32px,6vw,64px);transition:background .2s,color .2s}
+.back:hover{background:var(--ball);color:var(--pine);border-color:var(--ball)}
+.hero p{color:#a9c2b6;font-size:1.05rem;margin-bottom:12px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,10vw,7rem);line-height:.95;letter-spacing:-.035em}
+
+.cover{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:10px;margin-top:-40px;position:relative;box-shadow:0 12px 32px rgba(15,46,36,.25)}
+main{padding:clamp(40px,7vw,72px) 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.02em;margin-bottom:24px}
+
+.program{border-top:2px solid var(--ink)}
+.program>li{list-style:none;padding:22px 0;border-bottom:1px solid var(--line)}
+.program>li>a{font-family:var(--display);font-weight:500;font-size:1.25rem;text-decoration:none;border-bottom:2px solid var(--ball)}
+.program>li>a:hover{background:var(--ball)}
+.steps{margin:14px 0 0 1.4em;color:var(--mute);display:grid;gap:4px}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(40px,7vw,64px)}
+.chips li{padding:8px 18px;border-radius:999px;background:var(--pine);color:var(--fog);font-weight:500}
+.club{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:center}
+.clubs{border-top:2px solid var(--ink)}
+.club h3{font-family:var(--display);font-weight:500;font-size:1.25rem;display:flex;align-items:center;gap:10px}
+.club h3 img{width:20px;height:20px;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{text-decoration:none;font-weight:500;font-size:.92rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;transition:background .2s,border-color .2s}
+.links a:hover{background:var(--ball);border-color:var(--ball)}
+.note{color:var(--mute);font-size:.92rem;margin-bottom:16px}
+@media (max-width:640px){.club{grid-template-columns:1fr}}
+footer{padding:0 0 40px;color:var(--mute);font-size:.9rem}
+</style>
+-->
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="./">&larr; Back</a>
+    <h1>Rome</h1>
+  </div>
+</header>
+
+<div class="wrap">
+  <img class="cover" src="assets/images/roma-large.jpeg" alt="">
+</div>
+
+<main>
+  <div class="wrap">
+    <h2>In October 2027</h2>
+    <ul class="chips">
+      <li>Fioranello</li>
+      <li>Parco Di Roma</li>
+      <li>Acquasanta</li>
+      <li>Parco de' Medici</li>
+      <li>Castelgandolfo</li>
+    </ul>
+    <h2>Golf courses</h2>
+    <div class="clubs">
+      <div class="club">
+        <h3>Marco Simone<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://golfmarcosimone.com" target="_blank" rel="noopener">Website</a><a href="https://golfmarcosimone.com/events-calendar" target="_blank" rel="noopener">Tournaments</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=621" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Marco-Simone-Golf-&amp;-Country-Club/" target="_blank" rel="noopener">Golfamore</a></div>
       </div>
-      <div id="project-details">
-        <div class="subheader-text">Golf courses:</div>
-        <div class="project-details-content">
-          <div class="body-text">
-            Marco Simone <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://golfmarcosimone.com" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://golfmarcosimone.com/events-calendar" target="_blank">Tournaments</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=621" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Marco-Simone-Golf-&-Country-Club/" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-           <div class="body-text">
-            Circolo del Golf Roma Acquasanta <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://golfroma.it/en/" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=36" target="_blank">Gesgolf</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Country Club Castelgandolfo <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.golfclubcastelgandolfo.it" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfclubcastelgandolfo.it/calendario.php?l=en&id=#2026-11-15" target="_blank">Tournaments</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Castelgandolfo-Golf-Club/" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Golf Club Parco de' Medici <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.golfparcodemedici.it/" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfparcodemedici.it/calendario-gare/" target="_blank">Tournaments</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=112" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Sheraton-Rome-Parco-de-Medici-Hotel/" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Golf Nazionale Sutri <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://golfnazionale.it" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=601" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Golf-Nazionale" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Olgiata Golf Club <image src="./assets/icons/checkmark.svg" class="right-arrow-icon"/> 
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.olgiatagolfclub.com/en/" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=28" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Olgiata-Golf-Club" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Fioranello Golf Club
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.fioranellogolf.it/en/" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=745" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Fioranello-Golf-Club/" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Parco Di Roma Golf Club
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.golfparcodiroma.it" target="_blank">Website</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfparcodiroma.it/en/calendario/" target="_blank">Tournaments</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.gesgolf.it/GolfOnline/Clubs/default.aspx?circolo_id=783" target="_blank">Gesgolf</a>
-              </li>
-              <li>
-                <a class="no-underline" href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Golf-Club-Parco-di-Roma" target="_blank">Golfamore</a>
-              </li>
-            </ul>
-          </div>
-          <div class="body-text">
-            Marediroma
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.golfmarediroma.com" target="_blank">Website</a>
-              </li>
-            </ul>
-          </div>
-           <div class="body-text">
-            ARCHI DI CLAUDIO Golf Club
-            <ul>
-              <li>
-                <a class="no-underline" href="https://www.archidiclaudiogolf.it/" target="_blank">Website</a>
-              </li>
-            </ul>
-          </div>
-        </div>
+      <div class="club">
+        <h3>Circolo del Golf Roma Acquasanta<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://golfroma.it/en/" target="_blank" rel="noopener">Website</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=36" target="_blank" rel="noopener">Gesgolf</a></div>
+      </div>
+      <div class="club">
+        <h3>Country Club Castelgandolfo<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://www.golfclubcastelgandolfo.it" target="_blank" rel="noopener">Website</a><a href="https://www.golfclubcastelgandolfo.it/calendario.php?l=en&amp;id=#2026-11-15" target="_blank" rel="noopener">Tournaments</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Castelgandolfo-Golf-Club/" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Golf Club Parco de' Medici<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://www.golfparcodemedici.it/" target="_blank" rel="noopener">Website</a><a href="https://www.golfparcodemedici.it/calendario-gare/" target="_blank" rel="noopener">Tournaments</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=112" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Sheraton-Rome-Parco-de-Medici-Hotel/" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Golf Nazionale Sutri<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://golfnazionale.it" target="_blank" rel="noopener">Website</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=601" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Golf-Nazionale" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Olgiata Golf Club<img src="assets/icons/checkmark.svg" alt="Checked" title="Checked"></h3>
+        <div class="links"><a href="https://www.olgiatagolfclub.com/en/" target="_blank" rel="noopener">Website</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=28" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Olgiata-Golf-Club" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Fioranello Golf Club</h3>
+        <div class="links"><a href="https://www.fioranellogolf.it/en/" target="_blank" rel="noopener">Website</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/gare.aspx?circolo_id=745" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Fioranello-Golf-Club/" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Parco Di Roma Golf Club</h3>
+        <div class="links"><a href="https://www.golfparcodiroma.it" target="_blank" rel="noopener">Website</a><a href="https://www.golfparcodiroma.it/en/calendario/" target="_blank" rel="noopener">Tournaments</a><a href="https://www.gesgolf.it/GolfOnline/Clubs/default.aspx?circolo_id=783" target="_blank" rel="noopener">Gesgolf</a><a href="https://www.golfamore.com/en/golf-courses/Italy/Mellersta-Italien/Golf-Club-Parco-di-Roma" target="_blank" rel="noopener">Golfamore</a></div>
+      </div>
+      <div class="club">
+        <h3>Marediroma</h3>
+        <div class="links"><a href="https://www.golfmarediroma.com" target="_blank" rel="noopener">Website</a></div>
+      </div>
+      <div class="club">
+        <h3>ARCHI DI CLAUDIO Golf Club</h3>
+        <div class="links"><a href="https://www.archidiclaudiogolf.it/" target="_blank" rel="noopener">Website</a></div>
       </div>
     </div>
-	</body>
+  </div>
+</main>
+
+<footer><div class="wrap"></div></footer>
+</body>
 </html>
