@@ -1,51 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-        <title>Drive</title>
-        <link rel="icon" href="./assets/icons/golf.png" />
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-		    <link rel="stylesheet" href="./css/styles.css">
-        <script defer src="./js/script.js"></script>
-	</head>
-	<body>
-    <div id="main-content">
-      <div id="project-header">
-       <a class="button" href="./">
-              <span class="button-text">Back</span>
-            </a>
-        <div class="main-title">Drive, attack angle etc</div>
-        <image class="project-header-image" src="./assets/images/drive.png">
-      </div>
-      <div id="project-details">
-        <div class="body-text">
-            <ul>
-                <li><a class="no-underline" href="https://www.youtube.com/watch?v=lCz5lVhGB9A" target="_blank">Tatu pajula</a></li>
-                <ul>
-                  <li>Faster back swing</li>
-                  <li>Stop at the top, let it drop and then speed up to down</li>
-                  <li>Wrists</li>
-                  <li>Pull the crip</li>
-                </ul>
-            </ul>
-            <ul>
-                <li><a class="no-underline" href="https://www.instagram.com/reel/DZurpJGtD50" target="_blank">Wrists</a></li>
-            </ul>
-            <ul>
-                <li><a class="no-underline" href="https://youtu.be/2YjfgDOp30Q?is=KAYQ3VSzwoFJm5pW" target="_blank">You're Looking For Speed in the Wrong Place</a></li>
-            </ul>
-            <ul>
-                <li><a class="no-underline" href="https://youtu.be/WcEgljXW6a4?is=4z_uwRtvJXnPipLa" target="_blank">Why 99% of Golfers Cannot Create Pro Level Clubhead Speed</a></li>
-            </ul>
-            <ul>
-                <li><a class="no-underline" href="https://www.instagram.com/reel/DdhgAk4hmD2/?stkn=a3E3cmNodnRzMG45" target="_blank">Check that the blade straightens out</a></li>
-            </ul>
-            <ul>
-                <li><a class="no-underline" href="https://www.instagram.com/reel/Ddr7OXmiGLb/?stkn=MTU2bmVpY3ltc3FldQ==" target="_blank">Push and turn</a></li>
-            </ul>
-        </div>
-      </div>
-    </div>
-	</body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive</title>
+<meta name="description" content="">
+<link rel="icon" href="./assets/icons/golf.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<!--<style>
+:root{
+  --pine:#0f2e24; --pine-2:#17423a; --fog:#eef2ee; --ink:#13201b; --mute:#5b6b63;
+  --line:#d5ddd6; --ball:#e9e36a;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--body);background:var(--fog);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+.hero{background:var(--pine);color:var(--fog);padding:28px 0 clamp(40px,7vw,72px)}
+.back{display:inline-block;text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 16px;border:1px solid #3b5f52;border-radius:999px;margin-bottom:clamp(32px,6vw,64px);transition:background .2s,color .2s}
+.back:hover{background:var(--ball);color:var(--pine);border-color:var(--ball)}
+.hero p{color:#a9c2b6;font-size:1.05rem;margin-bottom:12px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,10vw,7rem);line-height:.95;letter-spacing:-.035em}
+
+.cover{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:10px;margin-top:-40px;position:relative;box-shadow:0 12px 32px rgba(15,46,36,.25)}
+main{padding:clamp(40px,7vw,72px) 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.02em;margin-bottom:24px}
+
+.program{border-top:2px solid var(--ink)}
+.program>li{list-style:none;padding:22px 0;border-bottom:1px solid var(--line)}
+.program>li>a{font-family:var(--display);font-weight:500;font-size:1.25rem;text-decoration:none;border-bottom:2px solid var(--ball)}
+.program>li>a:hover{background:var(--ball)}
+.steps{margin:14px 0 0 1.4em;color:var(--mute);display:grid;gap:4px}
+footer{padding:0 0 40px;color:var(--mute);font-size:.9rem}
+</style>-->
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="./">&larr; Back</a>
+    <h1>Drive</h1>
+  </div>
+</header>
+
+<div class="wrap">
+  <img class="cover" src="assets/images/drive.png" alt="">
+</div>
+
+<main>
+  <div class="wrap">
+    <h2>Drive, attack angle etc</h2>
+    <ul class="program" style="padding:0">
+      <li>
+        <a href="https://www.youtube.com/watch?v=lCz5lVhGB9A" target="_blank" rel="noopener">Tatu pajula</a>
+        <ul class="steps">
+          <li>Faster back swing</li>
+          <li>Stop at the top, let it drop and then speed up to down</li>
+          <li>Wrists</li>
+          <li>Pull the grip</li>
+        </ul>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/reel/DZurpJGtD50" target="_blank" rel="noopener">Wrists</a>
+      </li>
+      <li>
+        <a href="https://youtu.be/2YjfgDOp30Q?is=KAYQ3VSzwoFJm5pW" target="_blank" rel="noopener">You're Looking For Speed in the Wrong Place</a>
+      </li>
+      <li>
+        <a href="https://youtu.be/WcEgljXW6a4?is=4z_uwRtvJXnPipLa" target="_blank" rel="noopener">Why 99% of Golfers Cannot Create Pro Level Clubhead Speed</a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/reel/DdhgAk4hmD2/?stkn=a3E3cmNodnRzMG45" target="_blank" rel="noopener">Check that the blade straightens out</a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/reel/Ddr7OXmiGLb/?stkn=MTU2bmVpY3ltc3FldQ==" target="_blank" rel="noopener">Push and turn</a>
+      </li>
+    </ul>
+  </div>
+</main>
+
+<footer><div class="wrap"></div></footer>
+</body>
 </html>
