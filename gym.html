@@ -1,76 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-        <title>GYM</title>
-        <link rel="icon" href="./assets/icons/golf.png" />
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-		    <link rel="stylesheet" href="./css/styles.css">
-        <script defer src="./js/script.js"></script>
-	</head>
-	<body>
-    <div id="main-content">
-      <div id="project-header">
-         <a class="button" href="./">
-              <span class="button-text">Back</span>
-            </a>
-        <div class="main-title">GYM</div>
-        <image class="project-header-image" src="./assets/images/gym.jpg">
-      </div>
-      <div id="project-details">
-        <div class="subheader-text">Program 1</div>
-        <div class="body-text">Arnold Schwarzenegger's Golden Six is a classic full-body workout routine designed to build muscle mass and strength, typically run 3 days a week (such as Monday, Wednesday, Friday) for about 8 to 12 weeks. You do the same six exercises each session, resting a full day between workouts.</div>
-        <div class="body-text"><a class="no-underline" href="https://www.youtube.com/watch?v=WaMqY2C9UrU" target="_blank">Golden Six</a></div>
-        <div class="body-text">
-            <ul>
-                <li>Barbell Squat: 3 sets x 10 reps</li>
-                <li>Wide-Grip Barbell Bench Press: 3 sets x 10 reps</li>
-                <li>Chin-Ups (or Pull-Ups): 3 sets to failure (max reps)</li>
-                <li>Behind-the-Neck Barbell Press: 3 sets x 10 reps</li>
-                <li>Barbell Bicep Curl: 3 sets x 10 reps</li>
-                <li>Sit-Ups / Crunches: 3 sets for max reps</li>
-            </ul>
-        </div>
-      </div>
-      <div id="project-details">
-        <div class="subheader-text">Program 2</div>
-        <div class="body-text">
-            <ul>
-                <li>Back swing</li>
-                <li>Lateral raise</li>
-                <li>Bulgarians</li>
-                <li>Kettlebell swing</li>
-                <li>Forearm plank</li>
-                <li>Rotational kettlebell swing</li>
-            </ul>
-        </div>
-        
-        <div class="body-text">
-            <video width="400" controls>
-                <source src="./assets/videos/gym.mov" type="video/mp4">
-                    Your browser does not support HTML video.
-            </video>
-        </div> 
-        <div class="body-text">
-            <video width="400" controls>
-                <source src="./assets/videos/bulgarian-slit-squats.mov" type="video/mp4">
-                Your browser does not support HTML video.
-            </video>
-        </div>           
-        <div class="body-text">
-            <video width="400" controls>
-                <source src="./assets/videos/kettlebell-swing.mov" type="video/mp4">
-                Your browser does not support HTML video.
-            </video>
-        </div>           
-        <div class="body-text">      
-            <video width="400" controls>
-                <source src="./assets/videos/rotational-kettlebell-swing.mov" type="video/mp4">
-                Your browser does not support HTML video.
-            </video> 
-        </div>
-      </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GYM</title>
+<meta name="description" content="">
+<link rel="icon" href="./assets/icons/golf.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles2.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="./">&larr; Back</a>
+    <h1>GYM</h1>
+  </div>
+</header>
+
+<div class="wrap">
+  <img class="cover" src="assets/images/gym.jpg" alt="">
+</div>
+
+<main>
+  <div class="wrap">
+    <section class="prog">
+    <h2>Program 1</h2>
+    <p class="intro">Arnold Schwarzenegger's Golden Six is a classic full-body workout routine designed to build muscle mass and strength, typically run 3 days a week (such as Monday, Wednesday, Friday) for about 8 to 12 weeks. You do the same six exercises each session, resting a full day between workouts.</p>
+    <a class="btn" href="https://www.youtube.com/watch?v=WaMqY2C9UrU" target="_blank" rel="noopener">Golden Six</a>
+    <ul class="list">
+      <li><b>Barbell Squat</b> <span>3 sets x 10 reps</span></li>
+      <li><b>Wide-Grip Barbell Bench Press</b> <span>3 sets x 10 reps</span></li>
+      <li><b>Chin-Ups (or Pull-Ups)</b> <span>3 sets to failure (max reps)</span></li>
+      <li><b>Behind-the-Neck Barbell Press</b> <span>3 sets x 10 reps</span></li>
+      <li><b>Barbell Bicep Curl</b> <span>3 sets x 10 reps</span></li>
+      <li><b>Sit-Ups / Crunches</b> <span>3 sets for max reps</span></li>
+    </ul>
+    </section>
+    <section class="prog">
+    <h2>Program 2</h2>
+    <ul class="list">
+      <li><b>Back swing</b></li>
+      <li><b>Lateral raise</b></li>
+      <li><b>Bulgarians</b></li>
+      <li><b>Kettlebell swing</b></li>
+      <li><b>Forearm plank</b></li>
+      <li><b>Rotational kettlebell swing</b></li>
+    </ul>
+    <div class="videos">
+      <video controls preload="metadata" playsinline src="assets/videos/gym.mov"></video>
+      <video controls preload="metadata" playsinline src="assets/videos/bulgarian-slit-squats.mov"></video>
+      <video controls preload="metadata" playsinline src="assets/videos/kettlebell-swing.mov"></video>
+      <video controls preload="metadata" playsinline src="assets/videos/rotational-kettlebell-swing.mov"></video>
     </div>
-	</body>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap"></div></footer>
+</body>
 </html>
+
