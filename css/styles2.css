@@ -86,3 +86,16 @@ main{padding:clamp(40px,7vw,72px) 0}
 .list span{color:var(--mute)}
 .btn{display:inline-block;margin-bottom:28px;font-family:var(--display);font-weight:500;font-size:1.15rem;text-decoration:none;border-bottom:2px solid var(--ball)}
 .btn:hover{background:var(--ball)}
+
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(40px,7vw,64px)}
+.chips li{padding:8px 18px;border-radius:999px;background:var(--pine);color:var(--fog);font-weight:500}
+.club{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:center}
+.clubs{border-top:2px solid var(--ink)}
+.club h3{font-family:var(--display);font-weight:500;font-size:1.25rem;display:flex;align-items:center;gap:10px}
+.club h3 img{width:20px;height:20px;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{text-decoration:none;font-weight:500;font-size:.92rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;transition:background .2s,border-color .2s}
+.links a:hover{background:var(--ball);border-color:var(--ball)}
+.note{color:var(--mute);font-size:.92rem;margin-bottom:16px}
+@media (max-width:640px){.club{grid-template-columns:1fr}}
+
