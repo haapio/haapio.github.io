@@ -69,7 +69,7 @@ main{padding:clamp(40px,7vw,72px) 0}
 .wrap h2{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.02em;margin-bottom:24px}
 .prog+.prog{margin-top:26px}
 .program>li>a.plain{border-bottom:2px solid var(--ball)}
-.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;border-top:2px solid var(--ink)}
 .videos video{width:100%;border-radius:10px;background:var(--pine);display:block}
 
 
