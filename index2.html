@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golf - Road to 110mph</title>
+<meta name="description" content="Golf season 2027: schedule, training and trips on the road to 110 mph.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#0f2e24; --pine-2:#17423a; --fog:#eef2ee; --ink:#13201b; --mute:#5b6b63;
+  --line:#d5ddd6; --ball:#e9e36a; --card:#ffffff;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--fog);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* hero */
+.hero{background:var(--pine);color:var(--fog);padding:clamp(56px,11vw,128px) 0 clamp(48px,8vw,88px)}
+.hero p.kicker{color:#a9c2b6;font-size:1.05rem;margin-bottom:12px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,12vw,8.5rem);line-height:.92;letter-spacing:-.035em}
+.hero h1 span{color:var(--ball)}
+.hero nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.hero nav a{text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 18px;border:1px solid #3b5f52;border-radius:999px;transition:background .2s,color .2s}
+.hero nav a:hover{background:var(--ball);color:var(--pine);border-color:var(--ball)}
+
+section{padding:clamp(48px,8vw,88px) 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:36px}
+
+/* schedule */
+.months{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.month{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.month h3{font-family:var(--display);font-weight:500;font-size:1.25rem}
+.month ul{list-style:none;padding:0;display:grid;gap:8px}
+.month li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.month li b{font-weight:600}
+.month li small{color:var(--mute);font-size:.92rem}
+.month.empty h3{color:#98a69e}
+.month.empty ul::before{content:"Nothing planned yet";color:#98a69e}
+.month.next{border-left:6px solid var(--ball);padding-left:16px;margin-left:-22px;background:linear-gradient(90deg,#f7f8d8,transparent 60%)}
+.tag{font-size:.8rem;font-weight:600;background:var(--pine);color:var(--ball);padding:2px 10px;border-radius:999px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.tile{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none;background:var(--pine-2);color:#fff}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,28,22,.85),transparent 55%)}
+.tile span{position:absolute;left:18px;bottom:16px;z-index:1;font-family:var(--display);font-weight:800;font-size:1.4rem}
+.tile:hover img{transform:scale(1.05)}
+.dark{background:var(--pine);color:var(--fog)}
+.dark .sub{color:#a9c2b6}
+
+footer{padding:32px 0;color:var(--mute);font-size:.9rem}
+@media (max-width:600px){
+  .month{grid-template-columns:1fr;gap:6px}
+  .month.next{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Golf season 2027</p>
+    <h1>Road to<br><span>110 mph</span></h1>
+    <nav aria-label="Sections">
+      <a href="#season">Season</a>
+      <a href="#training">Training</a>
+      <a href="#trips">Trips</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="season">
+  <div class="wrap">
+    <h2>Season calendar</h2>
+    <p class="sub">December 2026 to October 2027</p>
+    <ol class="months">
+      <li class="month next"><h3>December</h3><ul>
+        <li><span class="tag">Next</span><b>Shoot Out 2</b><small>Sat 19.12. 16-18 · 100m - 160m · Tapiola Golf</small></li></ul></li>
+      <li class="month"><h3>January</h3><ul>
+        <li><b>Shoot Out 3</b><small>Sat 30.1. 16-18 · Simulator · Pickala Golf</small></li></ul></li>
+      <li class="month"><h3>February</h3><ul>
+        <li><b>Shoot Out 4</b><small>Sat 27.2. 16-18 · &lt; 120m · Sarfvik</small></li></ul></li>
+      <li class="month empty"><h3>March</h3><ul></ul></li>
+      <li class="month"><h3>April</h3><ul>
+        <li><b>SHG Talkoot</b></li></ul></li>
+      <li class="month"><h3>May</h3><ul>
+        <li><b>Oberstdorf</b></li>
+        <li><b>Lakisto MIDTOUR</b><small>22-23.5.</small></li></ul></li>
+      <li class="month"><h3>June</h3><ul>
+        <li><b>St. Laurence MIDTOUR</b><small>12-13.6.</small></li>
+        <li><b>Vierumäki MIDTOUR</b><small>19-20.6.</small></li>
+        <li><b>SHG-Päivä</b></li>
+        <li><b>SHG Marathon</b></li></ul></li>
+      <li class="month"><h3>July</h3><ul>
+        <li><b>Kytäjä MIDTOUR</b><small>8-10.7.</small></li></ul></li>
+      <li class="month"><h3>August</h3><ul>
+        <li><b>Aulanko MIDTOUR</b><small>14-15.8.</small></li>
+        <li><b>SHG mid-mestikset?</b></li>
+        <li><b>SHG mestikset</b></li></ul></li>
+      <li class="month"><h3>September</h3><ul>
+        <li><b>Boss &amp; Kiho</b></li></ul></li>
+      <li class="month"><h3>October</h3><ul>
+        <li><b>Päättäjäiskisa</b></li>
+        <li><b>Rooma</b><small>End of October</small></li></ul></li>
+    </ol>
+  </div>
+</section>
+
+<section id="training" class="dark">
+  <div class="wrap">
+    <h2>Training</h2>
+    <p class="sub">The work behind the speed.</p>
+    <div class="tiles">
+      <a class="tile" href="speed-training.html"><img src="assets/images/speed-training.jpg" alt="" loading="lazy"><span>Speed training</span></a>
+      <a class="tile" href="stretching.html"><img src="assets/images/stretching.png" alt="" loading="lazy"><span>Stretching</span></a>
+      <a class="tile" href="gym.html"><img src="assets/images/gym.jpg" alt="" loading="lazy"><span>GYM</span></a>
+      <a class="tile" href="drive.html"><img src="assets/images/drive.png" alt="" loading="lazy"><span>Drive</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="trips">
+  <div class="wrap">
+    <h2>Trips</h2>
+    <p class="sub">Where the clubs are travelling.</p>
+    <div class="tiles">
+      <a class="tile" href="rome.html"><img src="assets/images/rome.png" alt="" loading="lazy"><span>Rome</span></a>
+      <a class="tile" href="oberstdorf.html"><img src="assets/images/oberstdorf.png" alt="" loading="lazy"><span>Oberstdorf</span></a>
+      <a class="tile" href="etretat.html"><img src="assets/images/etretat.jpg" alt="" loading="lazy"><span>Étretat</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+</body>
+</html>
